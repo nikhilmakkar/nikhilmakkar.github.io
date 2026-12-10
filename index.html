@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nikhil Makkar</title>
-<meta name="description" content="Nikhil Makkar — founding engineer at Auric AI Labs. Computer vision, transfer learning, multi-modal transfer learning for geospatial data.">
+<meta name="description" content="Nikhil Makkar — ML research engineer and former founding engineer. Computer vision, multimodal learning, domain adaptation, and foundation-model evaluation.">
 <meta property="og:title" content="Nikhil Makkar">
-<meta property="og:description" content="Computer vision, transfer learning, multi-modal transfer learning for geospatial data.">
+<meta property="og:description" content="ML research engineer working across computer vision, multimodal learning, and model generalization.">
 <meta property="og:image" content="https://nikhilmakkar.github.io/nikhil-profile.jpg">
 <style>
 body{
@@ -22,7 +22,8 @@ a:focus-visible{outline:2px solid #1772d0;outline-offset:2px}
 
 /* header */
 .head{overflow:hidden}
-h1{font-size:34px;font-weight:600;letter-spacing:-.01em;margin:0 0 14px}
+h1{font-size:34px;font-weight:600;letter-spacing:-.01em;margin:0 0 7px}
+.tagline{font-size:15px;color:#666;margin:0 0 16px}
 .bio{margin:0}
 .links{margin:14px 0 0;font-size:15px}
 .links a{white-space:nowrap}
@@ -56,6 +57,7 @@ h1{font-size:34px;font-weight:600;letter-spacing:-.01em;margin:0 0 14px}
 .row .thumb{width:300px;flex-shrink:0}
 .row .thumb img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;
   border:1px solid #e2e2de;box-shadow:0 1px 4px rgba(0,0,0,.09)}
+.row .thumb img.chart{object-fit:contain;background:#fff}
 .row .body{flex:1;min-width:0}
 .title{font-weight:600}
 .authors,.venue{font-size:15px;color:#444}
@@ -88,14 +90,15 @@ footer{margin-top:40px;font-size:13px;color:#888}
   <div class="head">
     <div class="photo"><img src="nikhil-profile.jpg" alt="Nikhil Makkar"></div>
     <h1>Nikhil Makkar</h1>
-    <p class="bio">I'm currently a founding engineer at <a href="https://www.auricai.in/">Auric AI Labs</a> in Bangalore. Before Auric I was at Purdue, where I worked with <a href="https://www.cs.purdue.edu/people/faculty/aliaga.html">Dr. Daniel Aliaga</a> (Computer Science), <a href="https://engineering.purdue.edu/CCE/People/ptProfile?resource_id=222078">Dr. Jinha Jung</a> (Civil Engineering), and <a href="https://polytechnic.purdue.edu/profile/chang776">Dr. Soowon Chang</a> (School of Construction) on separate research problems. Earlier, I was in the GeoAI group at Oak Ridge National Laboratory, working with <a href="https://www.ornl.gov/staff-profile/lexie-yang">Dr. Lexie Yang</a> and <a href="https://www.ornl.gov/staff-profile/dalton-d-lunga">Dr. Dalton Lunga</a>, and I also did my MS (Electrical Engineering) at the University of Houston with <a href="https://www.ece.uh.edu/faculty/prasad">Dr. Saurabh Prasad</a>.</p>
+    <p class="tagline">ML Research Engineer · Former Founding Engineer</p>
+    <p class="bio">I'm a machine learning research engineer working on computer vision and multimodal learning. Most recently, I was the founding engineer at <a href="https://www.auricai.in/">Auric AI Labs</a> (April 2025–October 2026). Before that, I conducted research at Purdue University with <a href="https://www.cs.purdue.edu/people/faculty/aliaga.html">Dr. Daniel Aliaga</a>, <a href="https://engineering.purdue.edu/CCE/People/ptProfile?resource_id=222078">Dr. Jinha Jung</a>, and <a href="https://polytechnic.purdue.edu/profile/chang776">Dr. Soowon Chang</a>. Earlier, I worked in the GeoAI group at Oak Ridge National Laboratory with <a href="https://www.ornl.gov/staff-profile/lexie-yang">Dr. Lexie Yang</a> and <a href="https://www.ornl.gov/staff-profile/dalton-d-lunga">Dr. Dalton Lunga</a>, and completed my MS in Electrical Engineering at the University of Houston with <a href="https://www.ece.uh.edu/faculty/prasad">Dr. Saurabh Prasad</a>.</p>
     <p class="links">
-      <a href="mailto:nikhilmakkar2345@gmail.com">Email</a><span class="sep">/</span><a href="https://scholar.google.com/citations?user=-jwF2q4AAAAJ&hl=en">Scholar</a><span class="sep">/</span><a href="https://nikhilmakkar.substack.com/">Substack</a><span class="sep">/</span><a href="https://www.linkedin.com/in/nikhilmakkar2345/">LinkedIn</a>
+      <a href="mailto:nikhilmakkar2345@gmail.com">Email</a><span class="sep">/</span><a href="https://scholar.google.com/citations?user=-jwF2q4AAAAJ&hl=en">Scholar</a><span class="sep">/</span><a href="https://nikhilmakkar.substack.com/">Substack</a><span class="sep">/</span><a href="https://github.com/nikhilmakkar">GitHub</a><span class="sep">/</span><a href="https://www.linkedin.com/in/nikhilmakkar2345/">LinkedIn</a>
     </p>
   </div>
 
   <div class="bar">Research</div>
-  <p class="research">Interested in Computer Vision and Multi-modal Learning.</p>
+  <p class="research">Interested in Applied AI.</p>
 
   <div class="bar">Updates</div>
   <ul class="updates">
@@ -107,6 +110,17 @@ footer{margin-top:40px;font-size:13px;color:#888}
     <li><span class="d">[Dec 2024]</span> Left Purdue with an MS in Civil Engineering (Dropped out of PhD).</li>
     <li><span class="d">[Mar 2024]</span> Active learning work from ORNL finally accepted at J-STARS (phew!).</li>
   </ul>
+
+  <div class="bar">Selected Work</div>
+  <div class="row">
+    <div class="thumb"><img class="chart" src="https://raw.githubusercontent.com/nikhilmakkar/sar-gfm-bench/main/docs/assets/sar-gfm-benchmark-results.svg" alt="Results from the high-resolution SAR foundation-model benchmark" loading="lazy"></div>
+    <div class="body">
+      <div class="title">Benchmarking Foundation Models on High-Resolution SAR Imagery</div>
+      <div class="venue">Independent research · 2026</div>
+      <div class="note">Compared 14 vision, SAR, and geospatial model configurations for oriented aircraft detection. On this benchmark, general-purpose visual pretraining often transferred better than the tested geospatial foundation models. The conclusion is specific to this task and dataset.</div>
+      <div class="refs"><a href="https://nikhilmakkar.substack.com/p/performance-of-geo-foundation-models">write-up</a><span class="sep">/</span><a href="https://github.com/nikhilmakkar/sar-gfm-bench">code</a></div>
+    </div>
+  </div>
 
   <div class="bar">Publications</div>
 
@@ -283,7 +297,7 @@ footer{margin-top:40px;font-size:13px;color:#888}
     </div>
   </div>
 
-  <footer>Nikhil Makkar · Bangalore</footer>
+  <footer>Nikhil Makkar · India</footer>
 
 </div>
 
